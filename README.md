@@ -15,8 +15,7 @@ Support original Pad Motion developer zduny on Ko-Fi!
 - Navigate to the controls settings of your emulator. I recommend using the `Pro Controller` or `Handheld` as the emulated controller, as they only have one motion input.
 - Near the bottom find `Motion 1`, click it, and shake the mouse until it says `cemuhookudp`. Your mouse has now been assigned as the motion device.
 
-
-![image](https://user-images.githubusercontent.com/giacomozama/cemuhook-gyro-aim-linux/master/.github/images/eden_settings.png)
+![image](https://raw.githubusercontent.com/giacomozama/cemuhook-gyro-aim-linux/refs/heads/main/.github/images/eden_settings.png)
 
 - To lock the mouse to the emulator Window, make sure to enable mouse panning: set sensitivity to 1%, deadzone counterweight to 0%, and both stick decay values to 100%. By default, you can toggle mouse panning on and off (and thus lock/unlock your mouse from the window) with CTRL+F9 on Citron and Eden.
 - Ensure your have enabled gyro aiming in your game's settings
