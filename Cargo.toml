@@ -1,0 +1,11 @@
+[package]
+name = "cemuhook-gyro-aim-linux"
+version = "1.0.0"
+edition = "2018"
+description = "Linux-compatible implementation of the the Cemuhook gamepad motion protocol for gyro aiming on Switch emulators."
+license = "Apache-2.0"
+repository = "https://github.com/giacomozama/pad_motion_linux"
+
+[dependencies]
+ctrlc = "3.1.8"
+pad-motion = "0.1.6"
